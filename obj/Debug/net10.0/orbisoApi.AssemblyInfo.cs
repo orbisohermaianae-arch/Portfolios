@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("orbisoApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+53daf60228080c7b11f7b1c95c3ecaacc1308a22")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+43f9067a80be4aea8229ab28e892dbcfb4f3cbec")]
 [assembly: System.Reflection.AssemblyProductAttribute("orbisoApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("orbisoApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
