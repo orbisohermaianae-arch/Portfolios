@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: #ffc0cb; /* pink background on the body */
+}
+
+.container {
+    background: #fff;
+    margin: 20px auto; /* center horizontally */
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    width: 90%; /* increase width to let pink show as border-like on sides */
+    max-width: 800px; /* optional: keep it from being too wide */
+}
+
+h1 {
+    color: #ff4d88;
+}
+
+h2 {
+    color: #ff66a3;
+}
+
+p {
+    font-size: 14px;
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #ff66a3;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    margin: 5px 0;
+}
+.page {
+    display: block;
+}
+main {
+    margin-left: 0 !important;
+    width: 100%;
+}

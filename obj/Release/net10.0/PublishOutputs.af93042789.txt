@@ -1,0 +1,7 @@
+C:\xampp\htdocs\orbiso\orbisoApi\Orbiso\orbisoApi.exe
+C:\xampp\htdocs\orbiso\orbisoApi\Orbiso\appsettings.Development.json
+C:\xampp\htdocs\orbiso\orbisoApi\Orbiso\appsettings.json
+C:\xampp\htdocs\orbiso\orbisoApi\Orbiso\orbisoApi.dll
+C:\xampp\htdocs\orbiso\orbisoApi\Orbiso\orbisoApi.runtimeconfig.json
+C:\xampp\htdocs\orbiso\orbisoApi\Orbiso\orbisoApi.pdb
+C:\xampp\htdocs\orbiso\orbisoApi\Orbiso\orbisoApi.deps.json
